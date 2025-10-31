@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Code Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="container">
+        <h1>Code Editor</h1>
+        <div class="editor">
+            <div class="left">
+                <label>HTML</label>
+                <textarea onkeyup="run()" spellcheck="false" id="HTML-Code"></textarea>
+                <label>CSS</label>
+                <textarea onkeyup="run()" spellcheck="false" id="CSS-Code"></textarea>
+                <label>Javascript</label>
+                <textarea onkeyup="run()" spellcheck="false" id="JS-Code"></textarea>
+            </div>
+            <div class="right">
+                <label>Output</label>
+                <iframe id="Output"></iframe>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
